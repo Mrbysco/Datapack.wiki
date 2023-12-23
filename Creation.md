@@ -33,6 +33,7 @@ Now you're ready to add your desired change to the datapack. For this example, w
 To do this I'll create a folder inside of the `data` folder with the namespace I want my recipe to be under. 
 
 **Note:** You should use a unique namespace to avoid conflicts between different datapacks (or mods) unless you're overriding.
+
 *If you are overriding a vanilla recipe we would create a folder with the namespace `minecraft`.* 
 
 For this example I'll be creating a folder called `mydatapack` in which I'll create a folder called `recipes` which is the namespace the game reads recipes from.
