@@ -20,7 +20,7 @@ You can find a list of which Minecraft version corresponds to which pack_format 
 
 ### Step 3: Add the `data` folder
 In the same folder as your `pack.mcmeta` needs to be a folder with the name `data`. This data folder will house your recipes, advancements, worldgen etc. 
-In the end you should end up with the following folder structure
+In the end, you should end up with the following folder structure
 ```mermaid
 flowchart  TD
 A[My Datapack]
@@ -29,13 +29,13 @@ A  -->  C[data]
 ```
 
 ### Step 4: Add your desired change
-Now you're ready to add your desired change to the datapack. For this example we'll add a simple recipe that turns dirt to diamonds.
+Now you're ready to add your desired change to the datapack. For this example, we'll add a simple recipe that turns dirt to diamonds.
 To do this I'll create a folder inside of the `data` folder with the namespace I want my recipe to be under. 
 
 **Note:** You should use a unique namespace to avoid conflicts between different datapacks (or mods) unless you're overriding.
 *If you are overriding a vanilla recipe we would create a folder with the namespace `minecraft`.* 
 
-For this example I'll be creating a folder called `mydatapack` in which I'll create a folder called `recipes` which is the namespace the game read recipes from.
+For this example I'll be creating a folder called `mydatapack` in which I'll create a folder called `recipes` which is the namespace the game reads recipes from.
 You can find a list of vanilla namespaces [here](https://minecraft.wiki/w/Data_pack#data)
 
 In the created `recipes` folder I'll create a text file called `dirt_to_diamond.json` with the following contents:
@@ -52,7 +52,7 @@ In the created `recipes` folder I'll create a text file called `dirt_to_diamond.
   }
 }
 ```
-After this step my folder structure is as follows:
+After this step, my folder structure is as follows:
 ```mermaid
 flowchart  TD
 A[My Datapack]
