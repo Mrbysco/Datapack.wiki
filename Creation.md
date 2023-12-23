@@ -6,7 +6,7 @@
 The first step to creating a Datapack is setting up a folder for the datapack. This will be the root folder of your Datapack which houses all the files. You can name the folder whatever you want so for this tutorial we'll be naming it `My Datapack`.
 
 ### Step 2: Add `pack.mcmeta`
-Inside your folder you just created create a text file called `pack.mcmeta`.  This file is crucial as it holds the description of your datapack and specifies which Minecraft version it supports (pack format). 
+Inside your folder you just created create a text file called `pack.mcmeta`. This file is crucial as it holds the description of your datapack and specifies which Minecraft version it supports (pack format). 
 An example for the contents of the text file is as followed:
 ```json
 {
@@ -16,7 +16,7 @@ An example for the contents of the text file is as followed:
     }
 }
 ```
-You can find a list of which Minecraft version corresponds to which pack_format number [here](https://minecraft.wiki/w/Pack_format#List_of_data_pack_formats).
+**Note:** You can find a list of which Minecraft version corresponds to which pack_format number [here](https://minecraft.wiki/w/Pack_format#List_of_data_pack_formats).
 
 ### Step 3: Add the `data` folder
 In the same folder as your `pack.mcmeta` needs to be a folder with the name `data`. This data folder will house your recipes, advancements, worldgen etc. 
@@ -36,7 +36,7 @@ To do this I'll create a folder inside of the `data` folder with the namespace I
 *If you are overriding a vanilla recipe we would create a folder with the namespace `minecraft`.* 
 
 For this example I'll be creating a folder called `mydatapack` in which I'll create a folder called `recipes` which is the namespace the game reads recipes from.
-You can find a list of vanilla namespaces [here](https://minecraft.wiki/w/Data_pack#data)
+**Note:** You can find a list of vanilla namespaces [here](https://minecraft.wiki/w/Data_pack#data)
 
 In the created `recipes` folder I'll create a text file called `dirt_to_diamond.json` with the following contents:
 ```json
