@@ -16,7 +16,8 @@ An example for the contents of the text file is as followed:
     }
 }
 ```
-**Note:** You can find a list of which Minecraft version corresponds to which pack_format number [here](https://minecraft.wiki/w/Pack_format#List_of_data_pack_formats).
+> [!NOTE]
+> A list of which Minecraft version corresponds to which pack_format can be found [here](https://minecraft.wiki/w/Pack_format#List_of_data_pack_formats).
 
 ### Step 3: Add the `data` folder
 In the same folder as your `pack.mcmeta` needs to be a folder with the name `data`. This data folder will house your recipes, advancements, worldgen etc. 
@@ -71,7 +72,8 @@ On Windows you select the file and folder -> Right-click what you selected and c
 
 (If using WinRAR you can select the files -> Right-click -> press  `Add to archive` -> name it -> Make sure the `.zip` format is selected and press `OK`.
 
-**Note:** I only have experience with Windows, so if using MacOS or Linux I do not currently know how to create a zip. Feel free to tell me and I'll add a section for them.
+> [!NOTE]
+> I only have experience with Windows, so if using MacOS or Linux I do not currently know how to create a zip. Feel free to tell me and I'll add a section for them.
 
 
 ## Closing
