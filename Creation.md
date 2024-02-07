@@ -19,6 +19,26 @@ An example for the contents of the text file is as followed:
 > [!NOTE]
 > A list of which Minecraft version corresponds to which pack_format can be found [here](https://minecraft.wiki/w/Pack_format#List_of_data_pack_formats).
 
+> [!TIP]
+> From 1.20.2 onwards you can specify a range of pack formats using the optional `supported_formats` field. <br>
+> Examples: `18`, `[18,19]`, `{"min_inclusive": 18, "max_inclusive": 19}`
+<details>
+  <summary>Supported Formats example</summary>
+  
+```json
+{
+    "pack": {
+      "description": "My Dirt To Diamond recipe",
+      "pack_format": 18,
+      "supported_formats": {
+        "min_inclusive": 18,
+        "max_inclusive": 19
+      }
+    }
+}
+```
+</details>
+
 ### Step 3: Add the `data` folder
 In the same folder as your `pack.mcmeta` needs to be a folder with the name `data`. This data folder will house your recipes, advancements, worldgen etc. 
 In the end, you should end up with the following folder structure
